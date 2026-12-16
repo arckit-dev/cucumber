@@ -86,5 +86,10 @@
   "publishConfig": {
     "access": "public",
     "provenance": true
+  },
+  "pnpm": {
+    "overrides": {
+      "@cucumber/cucumber>semver": "^7.8.6"
+    }
   }
 }

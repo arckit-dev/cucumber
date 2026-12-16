@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@cucumber/cucumber>semver': ^7.8.6
+
 importers:
 
   .:
@@ -2417,11 +2420,6 @@ packages:
     resolution: {integrity: sha512-hunMQrEy1T6Jr2uEVjrAIqjwWcQTgOAcIM52C8MY1EZSD3DDNft04XzvYKPqjED65bNVVko0YI38nYeEHCX3yw==}
     engines: {node: '>=12'}
 
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
-    engines: {node: '>=10'}
-    hasBin: true
-
   semver@7.8.6:
     resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
@@ -3184,7 +3182,7 @@ snapshots:
       lodash.mergewith: 4.6.2
       luxon: 3.7.2
       read-package-up: 12.0.0
-      semver: 7.8.5
+      semver: 7.8.6
       string-argv: 0.3.2
       supports-color: 11.0.0
       type-fest: 5.10.0
@@ -4704,7 +4702,7 @@ snapshots:
   normalize-package-data@8.0.0:
     dependencies:
       hosted-git-info: 9.0.3
-      semver: 7.8.5
+      semver: 7.8.6
       validate-npm-package-license: 3.0.4
 
   normalize-url@9.0.1: {}
@@ -5020,8 +5018,6 @@ snapshots:
       - supports-color
 
   semver-regex@4.0.5: {}
-
-  semver@7.8.5: {}
 
   semver@7.8.6: {}
 
